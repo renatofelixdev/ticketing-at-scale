@@ -21,7 +21,7 @@ services:
       retries: 10
 
   valkey:
-    image: valkey/valkey:9.0-alpine
+    image: valkey/valkey:9.2-alpine
     ports:
       - "6379:6379"
     volumes:
